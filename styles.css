@@ -1,0 +1,9 @@
+:root { --card-ratio: 150%; }
+.poster { aspect-ratio: 2 / 3; object-fit: cover; }
+.truncate-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.truncate-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.clickable { cursor: pointer; }
+.empty-state { opacity: .75; }
+.badge-genre { text-transform: capitalize; }
+.fav { color: #dc3545; }
+.nav-link.active { font-weight: 600; }
